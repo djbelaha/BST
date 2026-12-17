@@ -80,6 +80,30 @@ TWITCH: https://www.twitch.tv/belaha_streams
 ------------------------------------------------------------
 🆕 LATEST UPDATES
 ------------------------------------------------------------
+17.12.2026 - Ver 2.0
+-	The patch has been adapted for ZDSimulator™ version 61.0;
+-	Original ChME3 sounds have been added;
+-	"Unipulse" sounds have been added for the ChS8 (depending on the model number);
+-	In-cab sounds are now 3D (audio output varies based on camera orientation);
+-	Options for adjusting the volume of various sounds have been added to the loader;
+-	The patch now integrates into the game automatically (the "START" button has been removed);
+-	A button to launch the patch has been added to the ZDSimulator™ game launcher.
+
+08.12.2026 - Ver 1.7.1 Beta
+- Fixed sounds for the ER9e;
+- Fixed the sound for the 395 brake valve;
+- Added the ability to include 395 brake valve sounds for individual locomotives or liveries;
+- Removed the PSS sound from the base CHS4kvr model and moved it to the folder for the 050 liverie. To add the PSS sound to a specific locomotive, copy the pss.wav file from BST\CHS4KVR\050\equip into the equip folder of the desired locomotive or liverie.
+
+30.11.2026 - Ver 1.7 Beta
+-	The patch's operational logic has been migrated to a new format for improved stability;
+-	Code stability in multiplayer mode has been enhanced (packet loss from the server no longer disrupts sounds);
+-	Fully original sounds for the ER9p have been added, covering everything from handbrakes to doors, traction motors, and more;
+-	Support for adding an automated announcement system (PSS) has been implemented;
+-	Wheel-clatter sounds for all AI/traffic locomotives have been added across all game modes;
+-	Sounds for many locomotives have been updated to higher-quality versions, recorded from actual rolling stock;
+-	Numerous minor fixes have been applied to ensure the patch runs more effectively.
+
 06.11.2026 - Ver 1.6 Beta
 -  Patch adapted for ZDSimulator™ version 60.3;
 -  External diesel engine sounds rebalanced;
